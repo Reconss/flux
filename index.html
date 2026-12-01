@@ -16,6 +16,10 @@
 <meta name="twitter:title" content="Flux · 发现值得收藏的好资源"/>
 <meta name="twitter:description" content="精选 AI 工具、开发工具、设计素材、影音娱乐与软件下载，800+ 优质网站一站直达。"/>
 <meta name="theme-color" content="#12b3a6"/>
+<!-- 域名由 tools/sync-domain.mjs 统一维护：canonical / og:url / JSON-LD / sitemap / robots -->
+<link rel="canonical" href="https://flux-flaxen.vercel.app/"/>
+<meta property="og:url" content="https://flux-flaxen.vercel.app/"/>
+<meta name="twitter:url" content="https://flux-flaxen.vercel.app/"/>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22><defs><linearGradient id=%22g%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 stop-color=%22%230ea5a0%22/><stop offset=%22100%25%22 stop-color=%22%2314b8a6%22/></linearGradient></defs><rect width=%2240%22 height=%2240%22 rx=%2211%22 fill=%22url(%23g)%22/><path d=%22M13 27c0-7 6-13 14-14-1 8-7 14-14 14z%22 fill=%22white%22/><circle cx=%2223%22 cy=%2217%22 r=%222.2%22 fill=%22%230ea5a0%22/></svg>">
 <!-- 字体：使用系统字体栈（含 PingFang SC / Microsoft YaHei），不依赖外部 Google Fonts，
      避免预览环境 CSP(default-src 'self') 拦截外链样式表；离线可用、国内加载更快。 -->
@@ -201,6 +205,12 @@
     </footer>
   </div>
 </div>
+
+<!-- ══ 分类导航（可抓取锚点文本：无静态分类页时提供分类入口） ══ -->
+<nav class="seo-cats" aria-label="资源分类">
+  <span class="seo-cats-label">按分类浏览：</span>
+  <a href="index.html?cat=ai">AI 工具</a><a href="index.html?cat=dev">开发工具</a><a href="index.html?cat=edu">教育学习</a><a href="index.html?cat=tools">实用工具</a><a href="index.html?cat=asset">素材资源</a><a href="index.html?cat=idea">灵感采集</a><a href="index.html?cat=read">阅读书籍</a><a href="index.html?cat=media">影音娱乐</a><a href="index.html?cat=audio">音乐播客</a><a href="index.html?cat=game">游戏平台</a><a href="index.html?cat=dl">软件下载</a><a href="index.html?cat=bt">BT 资源</a><a href="index.html?cat=mob">移动应用</a><a href="index.html?cat=linux">Linux/macOS</a><a href="index.html?cat=intl">国际社区</a>
+</nav>
 
 <!-- ══ EDITOR MODAL ══════════════════════════════════════ -->
 <div class="editor-modal" id="editorModal" role="dialog" aria-modal="true" aria-labelledby="editorTitle">
