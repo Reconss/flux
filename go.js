@@ -501,7 +501,7 @@
     const goBtn = $('goNow');
     goBtn.setAttribute('href', site.url);
     goBtn.setAttribute('target', '_blank');
-    goBtn.setAttribute('rel', 'noopener nofollow');
+    goBtn.setAttribute('rel', 'noopener noreferrer sponsored');
     goBtn.addEventListener('click', e => {
       // 兜底态：让浏览器原生行为接管（target=_blank 新标签打开）
       if (jumpLock === 'fallback') return;
